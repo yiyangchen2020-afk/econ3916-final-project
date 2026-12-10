@@ -38,3 +38,7 @@ Open Final_Project.ipynb in Google Colab and run all cells. The dataset is downl
 ## Limitations
 
 The data are from 2006 to 2010. The model should be tested on more recent housing data before being used in the current market.
+
+## Streamlit App
+
+https://yiyang-ames-housing.streamlit.app/
