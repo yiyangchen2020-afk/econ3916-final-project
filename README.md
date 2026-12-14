@@ -42,3 +42,7 @@ The data are from 2006 to 2010. The model should be tested on more recent housin
 ## Streamlit App
 
 https://yiyang-ames-housing.streamlit.app/
+
+## Video Presentation
+
+[ECON 3916 Final Project - Ames Housing Price Prediction](https://youtu.be/3dW5AFTygRo)
