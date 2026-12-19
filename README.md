@@ -1,3 +1,4 @@
+
 # Ames Housing Price Prediction
 
 ## Project Overview
@@ -43,6 +44,41 @@ The data are from 2006 to 2010. The model should be tested on more recent housin
 
 https://yiyang-ames-housing.streamlit.app/
 
+### How to Use the Dashboard
+
+Users can adjust four housing characteristics:
+
+- Living area (square feet)
+- Neighborhood
+- Year built
+- Overall quality (1–10)
+
+The Random Forest model provides a predicted sale price and an estimated 95% prediction interval. The visualization updates automatically when users change the input values.
+
+The prediction interval is calibrated using held-out prediction errors. Its coverage has not been independently validated.
+
+### Run the Dashboard Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yiyangchen2020-afk/econ3916-final-project.git
+cd econ3916-final-project
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
 ## Video Presentation
 
 [ECON 3916 Final Project - Ames Housing Price Prediction](https://youtu.be/3dW5AFTygRo)
+
